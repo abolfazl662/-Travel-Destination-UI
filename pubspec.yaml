@@ -1,0 +1,56 @@
+name: ui
+description: A new Flutter project
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.12.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  expandable_text: 2.3.0
+  cupertino_icons: ^1.0.8
+  expandable: ^5.0.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/1.jpg
+    - assets/images/2.jpg
+    - assets/images/3.jpg
+    - assets/images/C1.png
+    - assets/images/C2.png
+    - assets/images/C3.png
+    - assets/images/C4.png
+
+  fonts:
+    - family: Inter
+      fonts:
+        - asset: assets/fonts/InterVariable.ttf
+          weight: 100
+        - asset: assets/fonts/InterVariable.ttf
+          weight: 200
+        - asset: assets/fonts/InterVariable.ttf
+          weight: 300
+        - asset: assets/fonts/InterVariable.ttf
+          weight: 400
+        - asset: assets/fonts/InterVariable.ttf
+          weight: 500
+        - asset: assets/fonts/InterVariable.ttf
+          weight: 600
+        - asset: assets/fonts/InterVariable.ttf
+          weight: 700
+        - asset: assets/fonts/InterVariable.ttf
+          weight: 800
+        - asset: assets/fonts/InterVariable.ttf
+          weight: 900
